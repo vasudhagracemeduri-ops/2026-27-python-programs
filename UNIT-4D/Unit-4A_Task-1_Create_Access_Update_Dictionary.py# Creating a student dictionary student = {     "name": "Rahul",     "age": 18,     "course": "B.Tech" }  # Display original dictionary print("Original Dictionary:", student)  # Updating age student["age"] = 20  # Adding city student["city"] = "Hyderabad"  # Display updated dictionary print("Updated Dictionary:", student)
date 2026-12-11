@@ -1,0 +1,18 @@
+# Creating a student dictionary
+student = {
+    "name": "Rahul",
+    "age": 18,
+    "course": "B.Tech"
+}
+
+# Display original dictionary
+print("Original Dictionary:", student)
+
+# Updating age
+student["age"] = 20
+
+# Adding city
+student["city"] = "Hyderabad"
+
+# Display updated dictionary
+print("Updated Dictionary:", student)
