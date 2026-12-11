@@ -1,0 +1,12 @@
+try:
+    num = int(input("Enter a number: "))
+
+except ValueError:
+    print("Error: Please enter a valid integer")
+
+else:
+    square = num ** 2
+    print("Square:", square)
+
+finally:
+    print("Program finished")
